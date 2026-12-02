@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 import { FiGithub } from "react-icons/fi";
-import logo from "../assets/MandalaProject.svg";
+import logo from "../assets/W_Logo.svg";
 
 const Navbar = () => {
   const [open, setOpen] = useState(false);
