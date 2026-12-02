@@ -1,4 +1,4 @@
-import logo from "../assets/MandalaProject.svg";
+import logo from "../assets/Manova_Logo.svg";
 import { useLocation, useNavigate } from "react-router-dom";
 
 const Footer = () => {
@@ -37,7 +37,7 @@ const Footer = () => {
     <footer className="w-full border-t border-[#365FBE]/50">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 md:px-8 py-8 flex flex-col md:flex-row items-center justify-between gap-6 text-gray-400">
         <div className="flex items-center gap-2">
-          <img src={logo} className="h-8 sm:h-9" alt="MandalaProject" />
+          <img src={logo} className="h-4 sm:h-5" alt="MandalaProject" />
         </div>
 
         <ul className="flex flex-wrap items-center justify-center gap-4 sm:gap-6 text-sm">
@@ -77,7 +77,7 @@ const Footer = () => {
       </div>
 
       <div className="max-w-6xl mx-auto px-4 sm:px-6 md:px-8 text-center text-gray-400 text-sm py-6 border-t border-[#365FBE]/20">
-        © 2026 MandalaProject. All rights reserved.
+        © 2026 Manova. All rights reserved.
       </div>
     </footer>
   );
