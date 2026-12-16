@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 import { FiGithub } from "react-icons/fi";
-import logo from "../assets/Manova_Logo.svg";
+import logo from "../assets/MandalaProject.svg";
 
 const Navbar = () => {
   const [open, setOpen] = useState(false);
@@ -91,7 +91,7 @@ const Navbar = () => {
     >
       <div className="max-w-screen-xl mx-auto flex items-center justify-between px-4 sm:px-6 md:px-8 py-3 relative">
         <a href="#" className="flex items-center">
-          <img src={logo} className="h-5 sm:h-5 md:h-6 my-2" alt="logo" />
+          <img src={logo} className="h-6 sm:h-6 md:h-8 my-2" alt="logo" />
         </a>
 
         <div className="hidden md:flex absolute left-1/2 -translate-x-1/2">
